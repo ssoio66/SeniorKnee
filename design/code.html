@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>무릎인공관절 수술비 지원 도우미</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700&amp;family=Atkinson+Hyperlegible+Next:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f8faf7",
+                    "on-tertiary-fixed-variant": "#6e372d",
+                    "on-tertiary-fixed": "#380d07",
+                    "inverse-surface": "#2e312f",
+                    "surface-container-low": "#f2f4f1",
+                    "tertiary-fixed": "#ffdad4",
+                    "on-tertiary-container": "#ffd9d2",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#eceeeb",
+                    "on-background": "#191c1b",
+                    "inverse-on-surface": "#eff1ee",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#002019",
+                    "on-secondary-fixed-variant": "#703800",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f8faf7",
+                    "primary": "#0e5647",
+                    "secondary-container": "#ffa764",
+                    "tertiary": "#753c32",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#92d3bf",
+                    "secondary-fixed": "#ffdcc5",
+                    "primary-container": "#2e6f5e",
+                    "on-surface": "#191c1b",
+                    "surface-container-high": "#e6e9e6",
+                    "on-primary-container": "#adefda",
+                    "secondary": "#904d10",
+                    "surface-container-highest": "#e1e3e0",
+                    "tertiary-container": "#915348",
+                    "primary-fixed": "#aef0da",
+                    "secondary-fixed-dim": "#ffb782",
+                    "surface-tint": "#276958",
+                    "on-surface-variant": "#3f4945",
+                    "on-error": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#92d3bf",
+                    "outline": "#6f7975",
+                    "on-primary-fixed-variant": "#035141",
+                    "on-secondary-container": "#763b00",
+                    "surface-dim": "#d8dbd8",
+                    "surface-variant": "#e1e3e0",
+                    "outline-variant": "#bfc9c4",
+                    "on-secondary-fixed": "#301400",
+                    "tertiary-fixed-dim": "#ffb4a7",
+                    "surface": "#f8faf7",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-padding": "24px",
+                    "touch-target-min": "48px",
+                    "stack-gap-md": "16px",
+                    "gutter": "16px",
+                    "stack-gap-lg": "32px"
+            },
+            "fontFamily": {
+                    "label-md": ["Atkinson Hyperlegible Next"],
+                    "body-lg": ["Atkinson Hyperlegible Next"],
+                    "title-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Atkinson Hyperlegible Next"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["20px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "title-md": ["22px", {"lineHeight": "30px", "fontWeight": "600"}],
+                    "body-md": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "display-lg": ["36px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["28px", {"lineHeight": "36px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .chat-container::-webkit-scrollbar {
+            width: 6px;
+        }
+        .chat-container::-webkit-scrollbar-thumb {
+            background-color: #bfc9c4;
+            border-radius: 10px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-hidden flex h-screen">
+<!-- Sidebar Navigation -->
+<aside class="hidden lg:flex flex-col h-full w-72 bg-surface-container-low dark:bg-inverse-surface border-r border-outline-variant p-4 gap-stack-gap-md transition-all">
+<div class="flex flex-col gap-1 mb-4">
+<h1 class="text-title-md font-title-md font-bold text-primary dark:text-inverse-primary">수술비 지원 도우미</h1>
+<p class="text-label-md font-label-md text-on-surface-variant">Senior Care Support</p>
+</div>
+<button class="flex items-center gap-3 w-full bg-primary-container text-on-primary-container font-bold rounded-xl px-4 h-touch-target-min transition-all hover:scale-[0.98] active:translate-x-1 duration-200">
+<span class="material-symbols-outlined">add_comment</span>
+<span class="text-label-md font-label-md">New Consultation</span>
+</button>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-container text-on-primary-container font-bold rounded-xl" href="#">
+<span class="material-symbols-outlined">add_comment</span>
+<span class="text-label-md font-label-md">New Chat</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="text-label-md font-label-md">Consultations</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="text-label-md font-label-md">Region</span>
+</a>
+</nav>
+<div class="mt-auto flex flex-col gap-2 border-t border-outline-variant pt-4">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-label-md font-label-md">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">gavel</span>
+<span class="text-label-md font-label-md">Legal</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col relative h-full bg-background">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 lg:left-72 right-0 z-50 flex justify-between items-center px-container-padding h-touch-target-min bg-surface border-b border-outline-variant shadow-sm">
+<div class="flex items-center gap-2">
+<button class="lg:hidden p-2 text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-headline-lg-mobile font-headline-lg-mobile font-bold text-primary">무릎인공관절 수술비 지원 도우미</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors"><span class="material-symbols-outlined">text_increase</span></button>
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors"><span class="material-symbols-outlined">contrast</span></button>
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors"><span class="material-symbols-outlined">help</span></button>
+</div>
+</header>
+<!-- Chat Canvas -->
+<section class="flex-1 overflow-y-auto chat-container pt-20 pb-40 px-container-padding flex flex-col gap-stack-gap-lg max-w-[800px] mx-auto w-full" id="chat-canvas">
+<!-- Welcome Screen (Visible initially) -->
+<div class="flex flex-col items-center justify-center py-20 text-center space-y-6" id="welcome-screen">
+<div class="w-20 h-20 bg-primary-container/20 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+</div>
+<h2 class="text-display-lg font-display-lg text-on-surface tracking-tight">부모님의 무릎 수술 지원,<br/>무엇이 궁금하신가요?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3 w-full max-w-xl">
+<button class="p-4 bg-surface-container text-left rounded-2xl hover:bg-surface-container-high transition-all border border-outline-variant flex items-center justify-between group">
+<span class="text-label-md font-label-md">지원 대상인지 알고 싶어요</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</button>
+<button class="p-4 bg-surface-container text-left rounded-2xl hover:bg-surface-container-high transition-all border border-outline-variant flex items-center justify-between group">
+<span class="text-label-md font-label-md">전주 협약 병원 알려주세요</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</button>
+<button class="p-4 bg-surface-container text-left rounded-2xl hover:bg-surface-container-high transition-all border border-outline-variant flex items-center justify-between group">
+<span class="text-label-md font-label-md">신청 절차는?</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</button>
+<button class="p-4 bg-surface-container text-left rounded-2xl hover:bg-surface-container-high transition-all border border-outline-variant flex items-center justify-between group">
+<span class="text-label-md font-label-md">지원금 한도는?</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Active Chat Flow (Example Interaction) -->
+<!-- User Message -->
+<div class="flex justify-end w-full">
+<div class="bg-primary-container text-on-primary rounded-2xl p-4 max-w-[85%] shadow-md">
+<p class="text-body-md font-body-md">전주에 사시는 75세 어머니가 지원 대상인가요?</p>
+</div>
+</div>
+<!-- AI Response 1 -->
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-white text-sm" style="font-variation-settings: 'FILL' 1;">stethoscope</span>
+</div>
+<div class="bg-white border border-outline-variant rounded-2xl p-4 max-w-[85%] shadow-sm">
+<p class="text-body-md font-body-md">지원 대상 가능성이 높습니다. 아래 요약 정보를 확인해 보세요.</p>
+</div>
+</div>
+<!-- Eligibility Summary Card -->
+<div class="ml-12 glass-card rounded-3xl p-6 shadow-lg space-y-6 border border-primary/20">
+<div class="flex justify-between items-start">
+<span class="bg-primary text-white text-label-md font-label-md px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">verified</span> 지원 대상 가능성 높음
+                        </span>
+<div class="text-right">
+<p class="text-on-surface-variant text-sm">최대 지원금</p>
+<p class="text-headline-lg font-headline-lg text-primary">120만원</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-3 bg-background rounded-xl">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex-1">
+<p class="font-bold text-on-surface">연령 확인 (75세)</p>
+<p class="text-sm text-on-surface-variant">만 60세 이상 대상자입니다.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 bg-background rounded-xl opacity-80">
+<span class="material-symbols-outlined text-outline">help</span>
+<div class="flex-1">
+<p class="font-bold text-on-surface">소득 수준 확인</p>
+<p class="text-sm text-on-surface-variant">기초생활수급자 또는 차상위계층 해당 여부를 확인하세요.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 bg-background rounded-xl">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="flex-1">
+<p class="font-bold text-on-surface">질환 확인</p>
+<p class="text-sm text-on-surface-variant">인공관절 치환술이 필요한 무릎관절증 대상입니다.</p>
+</div>
+</div>
+</div>
+<!-- Source Card -->
+<div class="flex items-center gap-2 p-3 bg-surface-container-high rounded-lg text-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">description</span>
+<span>참거 문헌: 2026 노인보건복지사업안내 (보건복지부)</span>
+</div>
+</div>
+</div>
+<!-- AI Response 2 -->
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-white text-sm" style="font-variation-settings: 'FILL' 1;">stethoscope</span>
+</div>
+<div class="bg-white border border-outline-variant rounded-2xl p-4 max-w-[85%] shadow-sm">
+<p class="text-body-md font-body-md">전주 지역의 주요 협약 병원 목록입니다.</p>
+</div>
+</div>
+<!-- Hospital List Card -->
+<div class="ml-12 bg-white border border-outline-variant rounded-3xl overflow-hidden shadow-md">
+<div class="bg-surface-container-highest p-4 flex justify-between items-center">
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined">location_on</span>
+<span>전북특별자치도 전주시</span>
+</div>
+<span class="text-[10px] bg-primary/10 text-primary px-2 py-1 rounded font-bold">OFFICIAL DATA</span>
+</div>
+<div class="divide-y divide-outline-variant">
+<div class="p-4 hover:bg-surface-container-low transition-colors flex justify-between items-center">
+<div>
+<h4 class="font-bold text-on-surface">전주 예수병원</h4>
+<p class="text-sm text-on-surface-variant">전주시 완산구 서원로 365</p>
+<p class="text-sm text-primary font-medium mt-1">063-230-8114</p>
+</div>
+<button class="h-10 w-10 rounded-full border border-outline-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+<div class="p-4 hover:bg-surface-container-low transition-colors flex justify-between items-center">
+<div>
+<h4 class="font-bold text-on-surface">전북대학교병원</h4>
+<p class="text-sm text-on-surface-variant">전주시 덕진구 건지로 20</p>
+<p class="text-sm text-primary font-medium mt-1">063-250-1114</p>
+</div>
+<button class="h-10 w-10 rounded-full border border-outline-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+<div class="p-4 hover:bg-surface-container-low transition-colors flex justify-between items-center">
+<div>
+<h4 class="font-bold text-on-surface">대자인병원</h4>
+<p class="text-sm text-on-surface-variant">전주시 덕진구 견훤로 390</p>
+<p class="text-sm text-primary font-medium mt-1">063-240-2000</p>
+</div>
+<button class="h-10 w-10 rounded-full border border-outline-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Loading Indicator -->
+<div class="flex items-center gap-3 animate-pulse">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-outline-variant text-sm">sync</span>
+</div>
+<div class="text-on-surface-variant text-sm italic">정보를 확인하고 있어요...</div>
+</div>
+</section>
+<!-- Bottom Interface Group -->
+<div class="fixed bottom-0 left-0 lg:left-72 right-0 bg-background/90 backdrop-blur-md">
+<!-- Disclaimer Banner -->
+<div class="bg-surface-container-highest border-t border-outline-variant py-3 px-container-padding text-center">
+<p class="text-on-surface-variant text-xs flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">info</span>
+                    2026년 기준 정보이며, 최종 확인은 관할 보건소에서 받으세요
+                </p>
+</div>
+<!-- Input Area -->
+<div class="p-container-padding max-w-[848px] mx-auto w-full">
+<div class="relative flex items-center gap-3">
+<div class="relative flex-1 group">
+<input class="w-full h-14 pl-6 pr-14 rounded-2xl bg-white border-2 border-outline-variant focus:border-primary focus:ring-0 text-[18px] transition-all shadow-sm" placeholder="궁금한 내용을 입력하세요 (예: 전주 병원 추천)" type="text"/>
+<button class="absolute right-2 top-2 h-10 w-10 bg-primary text-white rounded-xl flex items-center justify-center hover:bg-primary-container transition-colors shadow-lg active:scale-95 duration-150">
+<span class="material-symbols-outlined">arrow_upward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Global Footer (Optional overlay for accessibility) -->
+<footer class="sr-only">
+        © 2026 무릎인공관절 지원센터. 본 정보는 2026년 기준이며 법적 효력은 없습니다.
+    </footer>
+<script>
+        // Simple micro-interaction for chips
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                console.log('Interaction logged: ' + btn.innerText);
+            });
+        });
+
+        // Sticky header transparency on scroll logic
+        const chatCanvas = document.getElementById('chat-canvas');
+        const header = document.querySelector('header');
+        chatCanvas.addEventListener('scroll', () => {
+            if (chatCanvas.scrollTop > 20) {
+                header.classList.add('bg-opacity-95', 'backdrop-blur-md');
+            } else {
+                header.classList.remove('bg-opacity-95', 'backdrop-blur-md');
+            }
+        });
+    </script>
+</body></html>

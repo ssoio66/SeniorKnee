@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Allow live updates when this local development server is viewed on the same network.
+  allowedDevOrigins: ["192.168.10.111"],
 };
 
 export default nextConfig;
